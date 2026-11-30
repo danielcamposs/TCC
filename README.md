@@ -1,26 +1,29 @@
-# UStory.IA 🧠🤖
+# UStory.AI 🧠🤖
 
 **Uma Ferramenta Baseada em IA e RAG para Engenharia de Requisitos e Geração de Backlogs**
 
 ---
 
 ## 🌐 Visão Geral
-A **UStory.IA** é uma solução inteligente desenvolvida para otimizar o processo de Engenharia de Requisitos por meio da geração automatizada, estruturada e auditada de Histórias de Usuário (*User Stories*). 
+A **UStory.AI** é uma solução inteligente desenvolvida para otimizar o processo de Engenharia de Requisitos por meio da geração automatizada, estruturada e auditada de Histórias de Usuário (*User Stories*). 
 O sistema integra técnicas avançadas de Geração Aumentada por Recuperação (**RAG**), bases vetoriais em memória (**FAISS**) e ferramentas encadeadas em Python para transformar especificações de escopo em artefatos ágeis de alta qualidade, avaliados automaticamente com base nos frameworks **QUS** e **INVEST**.
 
 ---
 
 ## 🔗 Links e Avaliação
-- **📝 Formulário de Avaliação (TAM):** [Acessar Formulário TAM](https://docs.google.com/forms/d/e/1FAIpQLScXBCVIn4Big93odLjCgknyBbtWauECcO7YUaDN5qUJjeLbfw/viewform?usp=header)
-- **📋 Formulários de Avaliação de Qualidade das Histórias de Usuário:**
-  * **AV01:** [Acessar Formulário AV01](https://docs.google.com/forms/d/e/1FAIpQLSf7FoJTXSSaTAOscF2CkjC3gKCVk3zcMCefOChmH-5dUvnNqA/viewform?usp=header)
-  * **AV02:** [Acessar Formulário AV02](https://docs.google.com/forms/d/e/1FAIpQLScchIEDPf2GSF4kOMiPjVfRwy3Oo9r1nFcP1rvbzlGfDJaQYw/viewform?usp=header)
-  * **AV03:** [Acessar Formulário AV03](https://docs.google.com/forms/d/e/1FAIpQLScpZX8XHrI2ALrBkGtp7rwfheezWrXC_kqEyjfHz8F--hHWiQ/viewform?usp=header)
-- **📦 Material complementar do Estudo 2 (documentos de visão anonimizados enviados aos avaliadores):**
-  * **AV01 (conjuntos B e C):** [Documento AV01](https://docs.google.com/document/d/1ttMMgbPAp_17JzsfSaZ8bioitBX6OWjPL3NWhaMVGzM/edit?usp=sharing)
-  * **AV02 (conjuntos A e C):** [Documento AV02](https://docs.google.com/document/d/1XS-dISN2WvA1S69vDOO4x1-lPWR2Wyj3QrEYdpa4ckA/edit?usp=sharing)
-  * **AV03 (conjuntos A e B):** [Documento AV03](https://docs.google.com/document/d/1Gr37_cdLCr2dfDfIEzdUgLIzkplllNfVCkgKtu3-hpw/edit?usp=sharing)
-- **🌐 Aplicação Web (Streamlit):** [https://use-story-generation.streamlit.app/](https://use-story-generation.streamlit.app/)
+* 📝 **Formulário de Avaliação (TAM):** [Acessar Formulário TAM](#)
+* 📋 **Formulários de Avaliação de Qualidade das Histórias de Usuário:**
+  * **AV01:** [Acessar Formulário AV01](#)
+  * **AV02:** [Acessar Formulário AV02](#)
+  * **AV03:** [Acessar Formulário AV03](#)
+* 📦 **Material complementar do Estudo 2 (documentos de visão anonimizados enviados aos avaliadores):**
+  * **AV01 (conjuntos B e C):** [Documento AV01](#)
+  * **AV02 (conjuntos A e C):** [Documento AV02](#)
+  * **AV03 (conjuntos A e B):** [Documento AV03](#)
+* 📄 **Documentos de Escopo Utilizados nas Evoluções (V0 a V3):**
+  * **Documento de Escopo 1 (Acadêmico UFF):** [Acessar Documento 1](https://docs.google.com/document/d/e/2PACX-1vTwj4Yh9UVPzqEpHJMprp875O7bW6XRQek_JNl-1ZxriLWvXvWInIxlxaYY4-yTRRTvxNIvUSPkuFbm/pub)
+  * **Documento de Escopo 2 (Petição Inicial):** [Acessar Documento 2](https://docs.google.com/document/d/e/2PACX-1vRtT0Aq5KjiuZFx0_jc78-0dwqyo-DF--X1Ahvo3SuIGyJJlMaGMs5gCn9smxXH5uvaYYqR-ZBA2LEF/pub)
+* 🌐 **Aplicação Web (Streamlit):** [https://use-story-generation.streamlit.app/](https://use-story-generation.streamlit.app/)
 
 ---
 
