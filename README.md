@@ -1,11 +1,11 @@
-# UStory.AI 🧠🤖
+# UStory.IA 🧠🤖
 
 **Uma Ferramenta Baseada em IA e RAG para Engenharia de Requisitos e Geração de Backlogs**
 
 ---
 
 ## 🌐 Visão Geral
-A **UStory.AI** é uma solução inteligente desenvolvida para otimizar o processo de Engenharia de Requisitos por meio da geração automatizada, estruturada e auditada de Histórias de Usuário (*User Stories*). 
+A **UStory.IA** é uma solução inteligente desenvolvida para otimizar o processo de Engenharia de Requisitos por meio da geração automatizada, estruturada e auditada de Histórias de Usuário (*User Stories*). 
 O sistema integra técnicas avançadas de Geração Aumentada por Recuperação (**RAG**), bases vetoriais em memória (**FAISS**) e ferramentas encadeadas em Python para transformar especificações de escopo em artefatos ágeis de alta qualidade, avaliados automaticamente com base nos frameworks **QUS** e **INVEST**.
 
 ---
